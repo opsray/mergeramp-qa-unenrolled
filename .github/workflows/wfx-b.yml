@@ -1,4 +1,4 @@
-# wfx-b original
+# wfx-b changed by PR B
 name: wfx-b
 on: workflow_dispatch
 jobs:
